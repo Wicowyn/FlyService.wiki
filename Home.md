@@ -12,3 +12,5 @@
 > [Flight]<>-hotels*>[Hotel|-name:string;-adresse:string;-picture:picture|]
 
 > [Adiministrator|-firstName:string;-secondName:string;-email:string;-login:string;-password:string|connect();disconnect()]
+
+Pour la dernière version des de la collection PostMan [https://www.getpostman.com/collections/7723702af926b74fe931](https://www.getpostman.com/collections/7723702af926b74fe931)
